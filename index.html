@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0c">
+  <title>PAXLAVON BOXING</title>
+  <style>
+    :root{--gold:#d7b45b;--gold2:#a47b2b;--black:#0b0b0c;--panel:#151512;--muted:#aaa397}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;background:var(--black);color:#f4f0e7}
+    a{text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+    header{height:76px;display:flex;align-items:center;background:#10100f;border-bottom:1px solid #4a3b1d;position:sticky;top:0;z-index:10}
+    .nav{display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;color:var(--gold)}
+    .brand-logo{width:48px;height:48px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;font:900 20px Georgia;box-shadow:0 0 18px #c9a34a40}
+    .brand b{display:block;letter-spacing:1.5px}.brand small{display:block;color:var(--muted);letter-spacing:3px;font-size:9px;margin-top:3px}
+    nav{display:flex;gap:24px}nav a{color:#bfb8a9;font-size:13px}nav a:hover{color:var(--gold)}
+    .hero{min-height:610px;display:flex;align-items:center;background:linear-gradient(90deg,#0b0b0cf2 0%,#0b0b0cbd 48%,#0b0b0c55 100%),radial-gradient(circle at 78% 30%,#80632b55,transparent 32%),linear-gradient(135deg,#17140d,#080808);border-bottom:1px solid #3c301b}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:45px}
+    .kicker{color:var(--gold);font-size:11px;font-weight:800;letter-spacing:3px}.hero h1{font-size:clamp(42px,7vw,72px);line-height:.98;margin:18px 0;letter-spacing:-3px;color:var(--gold)}
+    .hero p{max-width:520px;color:#c4bdaf;line-height:1.8}
+    .btn{display:inline-block;border:0;border-radius:11px;padding:13px 20px;margin-top:12px;background:linear-gradient(135deg,#e4c36d,#a47b2b);color:#111;font-weight:850;cursor:pointer}
+    .hero-logo{width:min(300px,80%);aspect-ratio:1;margin:auto;border:3px solid var(--gold);border-radius:50%;display:grid;place-items:center;box-shadow:0 0 70px #c9a34a25;animation:float 3s ease-in-out infinite}
+    .hero-logo .pb{font:900 clamp(70px,12vw,120px) Georgia;color:var(--gold);letter-spacing:-12px;text-shadow:0 8px 25px #000}
+    @keyframes float{50%{transform:translateY(-12px)}}
+    section{padding:70px 0}.head{text-align:center;margin-bottom:32px}.head h2{font-size:34px;color:var(--gold);margin:10px}.head p{color:var(--muted)}
+    #schedule{background:#10100f}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{background:linear-gradient(145deg,#1b1a17,#111110);border:1px solid #574523;border-radius:18px;padding:24px}.time{font-size:24px;color:var(--gold);font-weight:850;margin:12px 0 5px}.card p{color:var(--muted)}
+    #apply{background:radial-gradient(ellipse at 15% 0%,#2a2113,#10100f 55%)}
+    .apply-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:24px;align-items:start}
+    .contacts,.form{border-radius:22px;border:1px solid #574523}.contacts{background:linear-gradient(160deg,#241c0f,#12110f);padding:28px}
+    .contacts h3{color:var(--gold);font-size:27px;margin:0 0 8px}.contacts p{color:#c0b9aa;line-height:1.7}
+    .contact{display:flex;align-items:center;gap:14px;padding:14px;margin-top:12px;border:1px solid #574523;border-radius:15px;background:#ffffff08;color:#f4f0e7}
+    .contact:hover{border-color:var(--gold);transform:translateX(5px)}.contact i{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#e4c36d,#a47b2b);color:#111;font-style:normal;font-weight:900}
+    .contact small{display:block;color:var(--muted);letter-spacing:2px;font-size:9px}.contact b{display:block;margin-top:3px}
+    .form{background:#171614;padding:26px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:7px;margin-bottom:14px}.field.full{grid-column:1/-1}
+    label{color:var(--gold);font-size:11px;font-weight:800}input,select,textarea{width:100%;border:1px solid #4a4030;border-radius:10px;padding:13px;background:#10100f;color:#f4f0e7;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--gold)}
+    textarea{min-height:90px;resize:vertical}.notice{color:var(--muted);font-size:12px;line-height:1.6;margin-top:12px}.form button{width:100%;font-size:15px}
+    #appMsg{color:var(--gold);font-size:13px;margin-top:12px}
+    footer{border-top:1px solid #4a3b1d;background:#090909;padding:25px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:12px}
+    @media(max-width:760px){nav a{display:none}.hero{min-height:570px}.hero-grid,.apply-grid{grid-template-columns:1fr}.hero-grid{gap:20px}.hero-logo{width:210px}.cards{grid-template-columns:1fr}.fields{grid-template-columns:1fr}.field.full{grid-column:auto}.foot{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <header><div class="wrap nav"><a class="brand" href="#home"><span class="brand-logo">PB</span><span><b>PAXLAVON</b><small>BOXING CLUB</small></span></a><nav><a href="#home">Bosh sahifa</a><a href="#schedule">Jadval</a><a href="#apply">Ariza</a></nav></div></header>
+  <main>
+    <div id="home" class="hero"><div class="wrap hero-grid"><div><div class="kicker">PAXLAVON BOXING CLUB</div><h1>O‘ZINGNI SINOVDAN O‘TKAZ.</h1><p>Har bir kuchli natija intizom va mehnatdan boshlanadi. Maqsading sari birinchi qadamni bugun tashla.</p><a class="btn" href="#apply">Mashg‘ulotga yozilish</a></div><div class="hero-logo"><span class="pb">PB</span></div></div></div>
+    <section id="schedule"><div class="wrap"><div class="head"><div class="kicker">MASHG‘ULOT VAQTLARI</div><h2>O‘z vaqtingni tanla</h2><p>Mashg‘ulotlar yakshanbadan tashqari har kuni.</p></div><div class="cards"><div class="card"><div class="kicker">1-GURUH</div><div class="time">08:30 – 10:00</div><p>Ertalabki mashg‘ulot</p></div><div class="card"><div class="kicker">2-GURUH</div><div class="time">15:00 – 16:30</div><p>Kunduzgi mashg‘ulot</p></div><div class="card"><div class="kicker">3-GURUH</div><div class="time">17:00 – 19:00</div><p>Kechki mashg‘ulot</p></div></div></div></section>
+    <section id="apply"><div class="wrap"><div class="head"><div class="kicker">BIZGA QO‘SHILING</div><h2>Ariza qoldirish</h2><p>Ma’lumotlaringizni yuboring, siz bilan bog‘lanamiz.</p></div><div class="apply-grid">
+      <aside class="contacts"><h3>Bog‘lanish</h3><p>Qulay usulni tanlang — tez orada javob beramiz.</p><a class="contact" href="tel:+998996030700"><i>☎</i><span><small>TELEFON</small><b>99 603 67 00</b></span></a><a class="contact" href="https://t.me/paxlavon_boxing" target="_blank"><i>➤</i><span><small>TELEGRAM</small><b>@paxlavon_boxing</b></span></a><a class="contact" href="https://instagram.com/pahlavon_boxing" target="_blank"><i>◎</i><span><small>INSTAGRAM</small><b>@pahlavon_boxing</b></span></a></aside>
+      <form class="form" id="applicationForm"><div class="fields"><div class="field"><label>ISM</label><input id="firstName" required placeholder="Ismingiz"></div><div class="field"><label>FAMILIYA</label><input id="lastName" required placeholder="Familiyangiz"></div><div class="field full"><label>TELEFON RAQAM</label><input id="phone" type="tel" required placeholder="+998 90 123 45 67"></div><div class="field"><label>MASHG‘ULOT TARTIBI</label><select id="day" required><option value="">Tartibni tanlang</option><option>Har kuni</option><option>Kun ora</option></select></div><div class="field"><label>VAQT</label><select id="trainingTime" required><option value="">Vaqtni tanlang</option><option>08:30 – 10:00</option><option>15:00 – 16:30</option><option>17:00 – 19:00</option></select></div><div class="field full"><label>QO‘SHIMCHA MA’LUMOT</label><textarea id="note" placeholder="Qo‘shimcha izoh (ixtiyoriy)"></textarea></div></div><button class="btn" type="submit">Telegram orqali yuborish</button><div id="appMsg"></div><div class="notice">Tugmani bosganingizda Telegram ochiladi va ma’lumotlaringiz tayyor xabar bo‘lib chiqadi.</div></form>
+    </div></div></section>
+  </main>
+  <footer><div class="wrap foot"><span>© 2026 PAXLAVON BOXING. Barcha huquqlar himoyalangan.</span><span>Kuch • Intizom • G‘alaba</span></div></footer>
+  <script>
+    document.getElementById("applicationForm").addEventListener("submit",function(e){e.preventDefault();var f=e.currentTarget;if(!f.reportValidity())return;var v=id=>document.getElementById(id).value.trim();var text=["🆕 YANGI ARIZA!","🥊 PAXLAVON BOXING","","Men shug‘illanmoqchiman!","👤 Ism: "+v("firstName"),"👤 Familiya: "+v("lastName"),"📞 Telefon: "+v("phone"),"📅 Mashg‘ulot: "+v("day"),"🕒 Vaqt: "+v("trainingTime"),"📝 Izoh: "+(v("note")||"Yo‘q")].join("\n");var url="https://t.me/A_Akbar11?text="+encodeURIComponent(text);var w=window.open(url,"_blank");document.getElementById("appMsg").innerHTML="Telegram ochilmoqda. Xabar tayyor — «Yuborish» tugmasini bosing."+(!w?' <a href="'+url+'" target="_blank" style="color:#e4c36d">Telegramni ochish</a>':"");});
+  </script>
+</body>
+</html>
